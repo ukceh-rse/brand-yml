@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> This has been superseded by https://github.com/nerc-ceh/brand-kit .
+
 # brand.yml
 
 This repository contains a `brand.yml` configuration defining colours, typography, and logos consistent with the UK Centre for Ecology & Hydrology branding guidelines.
